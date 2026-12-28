@@ -5,7 +5,7 @@ In this project using ai and data analysis tool to analyze data for rent of bhk 
 A rent analytics project using house rent prices of metropolitan cities in India the dataset ( ~2 lakh houses) to uncover price of house across India. main columns are city, locality, layout type, price and area . In this project I use Perplexity, Gemini, SQL, Tableau.
 
 ## key insight
-overall performance , average rent per square root by city are :-
+overall performance , average rent per square foot by city are :-
 1  Mumbai           966.0 sqft
 2  Delhi           2078.0 sqft
 3  Pune            1050.0 sqft
@@ -32,4 +32,4 @@ Kaggle : use For Database .
 perplexity : Data cleansing and correction .
 Gemini : For cross-checking code and error management .
 SQL: Wrote 5 analytical queries (status_update.sql) 1. Average rent by city using Group by, 2. Number of listings per BHK type using Count,3. The 10 most expensive are  using Order by & Limit , 4. Rent ranking within each city , using a window function (Rank()) and 5. Average rent per square feet .
-Tableau: Built an interactive 1-page executive dashboard (Rent analysis dashboard.twb) with bar chat of average rent, pie chat for listing by BHK and rent vs size scatter analysis.
+Tableau: Built an interactive 1-page executive dashboard (Rent analysis dashboard.twb) with bar chart of average rent, pie chart for listing by BHK and rent vs size scatter analysis.
